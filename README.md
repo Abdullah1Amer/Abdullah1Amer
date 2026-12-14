@@ -12,9 +12,9 @@
 
 ### Summary
 
-IT manager with **11 years** across IT operations, infrastructure, networks and security. I run IT for a multi-company group (budgeting and cost control, incident management, Microsoft 365 and cloud, VoIP, audit and compliance) and report monthly to the management board. Previously I led the IT team across Remco Property Management, Stella Di Mare and Ayoubco Group, after moving up from system administrator through IT audit.
+IT manager with **11 years of total IT experience** across IT operations, infrastructure, networks and security. I run IT for a multi-company group (budgeting and cost control, incident management, Microsoft 365 and cloud, VoIP, audit and compliance) and report monthly to the management board. Previously I led the IT team across Remco Property Management, Stella Di Mare and Ayoubco Group, after moving up from system administrator through IT audit.
 
-**Certifications:** CCNA (2019) · CompTIA Network+ (2021) · MCSE · MCSA · MCITP (Microsoft) · ITIL 4 Foundation, with hands-on ITIL 4 and ITIL 5 practice across 11 years &nbsp;|&nbsp; **Education:** M.Sc. Computer Science, ML & AI (Cairo University, in progress) · PMP preparation (AUC)
+**Certifications:** CCNA (2019) · CompTIA Network+ (2021) · MCSE · MCSA · MCITP (Microsoft) · ITIL 4 Foundation &nbsp;|&nbsp; **Education:** M.Sc. Computer Science, ML & AI (Cairo University, in progress) · PMP preparation (AUC)
 
 ### Areas of expertise
 
@@ -35,7 +35,7 @@ IT manager with **11 years** across IT operations, infrastructure, networks and 
 | **IT Modernization & Engineers Portal** | Moving a services company from standalone PCs to a Proxmox-hosted, GPO-managed AD domain, with a Firebase portal for field engineers | [Case study](https://abdullah1amer.github.io/#/case/al-shams-it-modernization) |
 | **ITAM: IT Asset Management** | Asset lifecycle, custody rules enforced in PostgreSQL, depreciation, RBAC and audit trail; Arabic / English RTL | [Case study](https://abdullah1amer.github.io/#/case/itam) |
 | **Windows Event Log Threat Hunting** | EVTX → ATT&CK mapping → IOC lists, PowerShell hunts and multi-SIEM rules | [Case study](https://abdullah1amer.github.io/#/case/evtx-threat-hunting) |
-| **[Aqaratkom](https://github.com/Abdullah1Amer/Aqaratkom)** | Real-estate CRM with a WhatsApp Cloud API bot, HMAC webhook verification and idempotency. *Built in collaboration.* | [Case study](https://abdullah1amer.github.io/#/case/aqaratkom) |
+| **Aqaratkom** | Real-estate CRM with a WhatsApp Cloud API bot, HMAC webhook verification and idempotency. *Built in collaboration.* | [Case study](https://abdullah1amer.github.io/#/case/aqaratkom) |
 | **IT Set Desk** | Helpdesk ticketing on Node.js and SQLite: RBAC, real-time updates, Arabic / English, SLA tracking, tamper-evident audit log | [Details](https://abdullah1amer.github.io/#projects) |
 | **E-Invoice Bulk Exporter** | MV3 browser extension that turns hours of portal downloads into one export plus an Excel report | [Case study](https://abdullah1amer.github.io/#/case/eta-einvoice-exporter) |
 
