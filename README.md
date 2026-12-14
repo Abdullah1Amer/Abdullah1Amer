@@ -14,7 +14,7 @@
 
 IT manager with **11 years** across IT operations, infrastructure, networks and security. I run IT for a multi-company group (budgeting and cost control, incident management, Microsoft 365 and cloud, VoIP, audit and compliance) and report monthly to the management board. Previously I led the IT team across Remco Property Management, Stella Di Mare and Ayoubco Group, after moving up from system administrator through IT audit.
 
-**Certifications:** CCNA (2019) · CompTIA Network+ (2021) · ITIL 4 Foundation &nbsp;|&nbsp; **Education:** M.Sc. Computer Science, ML & AI (Cairo University, in progress) · PMP preparation (AUC)
+**Certifications:** CCNA (2019) · CompTIA Network+ (2021) · ITIL 4 Foundation, with hands-on ITIL 4 and ITIL 5 practice across 11 years &nbsp;|&nbsp; **Education:** M.Sc. Computer Science, ML & AI (Cairo University, in progress) · PMP preparation (AUC)
 
 ### Areas of expertise
 
