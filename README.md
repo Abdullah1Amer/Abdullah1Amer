@@ -16,6 +16,8 @@ IT manager with **11 years of total IT experience** across IT operations, infras
 
 **Certifications:** CCNA (2019) · CompTIA Network+ (2021) · MCSE · MCSA · MCITP (Microsoft) · ITIL 4 Foundation &nbsp;|&nbsp; **Education:** M.Sc. Computer Science, ML & AI (Cairo University, in progress) · PMP preparation (AUC)
 
+**Courses (exam passed):** Cisco CCNP ENCOR · Microsoft Azure · AWS · Google Workspace administration
+
 ### Areas of expertise
 
 | | |
