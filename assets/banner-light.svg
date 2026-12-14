@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Abdullah Amer, IT Infrastructure and Systems Engineer">
+  <defs>
+    <linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#085CC4"/><stop offset="1" stop-color="#00687F"/></linearGradient>
+    <radialGradient id="g1" cx="0.18" cy="0.2" r="0.5"><stop offset="0" stop-color="#085CC4" stop-opacity="0.22"/><stop offset="1" stop-color="#085CC4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.85" cy="0.1" r="0.45"><stop offset="0" stop-color="#00687F" stop-opacity="0.16"/><stop offset="1" stop-color="#00687F" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#D0D7DE" stroke-opacity="0.45"/></pattern>
+    <clipPath id="r"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="300" fill="#FFFFFF"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect width="1200" height="300" fill="url(#g1)"/>
+    <rect width="1200" height="300" fill="url(#g2)"/>
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="none" stroke="#D0D7DE"/>
+  </g>
+  <g font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif">
+    <circle cx="64" cy="74" r="5" fill="#1A7F37"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <text x="80" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="3" fill="#00687F">INFRASTRUCTURE · SECURITY · AUTOMATION</text>
+    <text x="58" y="150" font-size="62" font-weight="700" fill="#1F2328">Abdullah Amer</text>
+    <text x="58" y="200" font-size="30" font-weight="600" fill="url(#t)">IT Infrastructure &amp; Systems Engineer</text>
+    <text x="58" y="245" font-size="18" fill="#57606A">Virtualization, identity, endpoint &amp; network management · SOC analysis · Internal tooling</text>
+  </g>
+  <g transform="translate(905 58)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    <rect width="250" height="150" rx="12" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="18" cy="18" r="4.5" fill="#FF5F57"/><circle cx="34" cy="18" r="4.5" fill="#FEBC2E"/><circle cx="50" cy="18" r="4.5" fill="#28C840"/>
+    <line x1="0" y1="34" x2="250" y2="34" stroke="#D0D7DE"/>
+    <text x="16" y="60" fill="#00687F">$ uptime</text><text x="16" y="80" fill="#1F2328">  11 years in IT</text>
+    <text x="16" y="106" fill="#00687F">$ status</text><text x="16" y="126" fill="#1F2328">  building &amp; securing</text>
+    <rect x="150" y="116" width="8" height="13" fill="#1F2328"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>
